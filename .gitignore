@@ -1,0 +1,30 @@
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+keystore/
+keystores/
+*.keystore
+secrets/
+
+# --- Foundry ---
+cache/
+out/
+# Deploy logs: review before ever committing (we record addresses in deployments/ instead)
+broadcast/
+
+# --- Frontend ---
+node_modules/
+.next/
+frontend/out/
+dist/
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

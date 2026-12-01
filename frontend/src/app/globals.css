@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jb), ui-monospace, monospace;
+  --color-ink: #e6e9f5;
+  --color-muted: #9aa3c0;
+  --color-card: #141b34;
+  --color-line: #26305a;
+  --color-teal: #2dd4bf;
+  --color-bad: #f87171;
+  --color-good: #34d399;
+  --color-warn: #fbbf24;
+}
+
+body {
+  background: radial-gradient(1200px 700px at 20% 0%, #16224a 0%, #0b1020 60%) fixed, #0b1020;
+  color: var(--color-ink);
+}

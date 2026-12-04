@@ -3,7 +3,7 @@
 **Stops address-poisoning scams across chains: no bot, no server, no keys.**
 Built on [Reactive Network Omni](https://dev.reactive.network/).
 
-▶️ **Demo video (2:46):** https://youtu.be/bwrmWG83hsE
+▶️ **Demo video (2:46):** https://youtu.be/bwrmWG83hsE · 🌐 **Live website:** https://lookalike-guard.vercel.app
 
 > Status: contracts and tests are done (58 tests passing, including fork tests against the real Lasna system contract and
 > the Ethereum / Base / Unichain Sepolia callback proxies; 96.8% line coverage).
@@ -136,8 +136,8 @@ forge script script/Demo.s.sol --sig "normalPayment(uint256)" 5000000           
 ```
 
 ### Website (live dashboard)
-[`frontend/`](frontend/) is a static Next.js + TypeScript + Tailwind + viem site with **no backend**: the browser reads
-Ethereum Sepolia and Reactive Lasna directly.
+Live at **https://lookalike-guard.vercel.app**. [`frontend/`](frontend/) is a static Next.js + TypeScript + Tailwind +
+viem site with **no backend**: the browser reads Ethereum Sepolia and Reactive Lasna directly.
 
 - **Live activity:** every event that touches the vault (last 72 h), joined with the guard's reaction on Lasna and the vault's
   callback on Sepolia, shown as steps that turn ✅ / ⏳ / ❌ (with a timeout if Reactive Network does not react).

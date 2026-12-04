@@ -3,6 +3,8 @@
 **Stops address-poisoning scams across chains: no bot, no server, no keys.**
 Built on [Reactive Network Omni](https://dev.reactive.network/).
 
+▶️ **Demo video (2:46):** https://youtu.be/bwrmWG83hsE
+
 > Status: contracts and tests are done (58 tests passing, including fork tests against the real Lasna system contract and
 > the Ethereum / Base / Unichain Sepolia callback proxies; 96.8% line coverage).
 > **Live on Reactive Lasna + Ethereum Sepolia.** First full loop on 2026-11-23: attack → protection in **12 s**

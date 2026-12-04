@@ -46,7 +46,7 @@ export const ADDR = {
 } as const satisfies Record<string, Address>;
 
 /** Public GitHub repository. Leave empty until the repo is public; the link is hidden while empty. */
-export const REPO_URL = "";
+export const REPO_URL = "https://github.com/shan-pt/lookalike-guard";
 
 // ---------------------------------------------------------------------------------------------------------------------
 // Explorers
